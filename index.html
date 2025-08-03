@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery slideToggle Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body>
+<input type="text" id="formus"/>
+<p id="para">hello brp</p>
+
+
+<script>
+$(document).ready(function(){
+  $('#formus').focus(function(){
+    $('#para').css("color","blue");
+  })
+    $('#formus').blur(function(){
+    $('#para').css("color","black");
+  })
+})
+</script>
+</body>
+</html>
+
+
